@@ -70,7 +70,7 @@
   <summary>🔥 주차별 발표자료</summary>
   <div markdown="1">
     <ul>
-<li><a href = https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C
+<li><a href = "https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C"
 >1주차 발표 자료</a></li>
 <li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C">2주차 발표 자료</a></li>
     </ul>
