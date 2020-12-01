@@ -4,7 +4,7 @@
 - [코딩&커밋 컨벤션](코딩_커밋_컨벤션)  
 - [팀 미팅](팀_미팅)  
 - [고민 사항](고민_사항)  
-- [백로그](백로그)  
+- [백로그](https://docs.google.com/spreadsheets/d/14eKEucJSMrM6gBRpGd5yzwMRDGIA4IOu6ElaB2hqD4c/edit?usp=sharing)  
 
 # 폐기된 사항
 - [바닐라 마켓 기획](바닐라_마켓_기획) 
