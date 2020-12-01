@@ -80,8 +80,8 @@
   <summary>🙄고민했던 내용들</summary>
   <div markdown="1">
     <ul>
-      <li> <a href="https://github.com/boostcamp-2020/Project18-D-WEB-CarrotMarket/wiki/miro_vs_%EB%8B%B9%EA%B7%BC%EB%A7%88%EC%BC%93">Miro vs 당근마켓</a> </li>
-<li> <a href="https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/%EC%96%B4%EC%A7%B8%EC%84%9C-%EB%B0%94%EB%8B%90%EB%9D%BC%EC%9D%B8%EA%B0%80-..!">어째서 바닐라인가...!</a></li>
+      <li> <a href="https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/miro_vs_%EB%8B%B9%EA%B7%BC%EB%A7%88%EC%BC%93">Miro vs 당근마켓</a> </li>
+<li> <a href="https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/%EC%96%B4%EC%A7%B8%EC%84%9C-%EB%B0%94%EB%8B%90%EB%9D%BC%EC%9D%B8%EA%B0%80...">어째서 바닐라인가...!</a></li>
     </ul>
   </div>
 </details>
