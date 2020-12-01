@@ -37,6 +37,7 @@
 <li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/%EC%9B%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">월요일 회의록</a></li>
 <li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">화요일 회의록
 </a></li>
+<li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/2%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">수요일 회의록</a></li>
 <li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98---%EA%B2%BD%EC%88%98,-%EC%8A%B9%ED%9A%A8">피어세션: 경수, 승효</a></li>
 <li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/%EB%91%98%EC%A7%B8%EC%A3%BC-%ED%9A%8C%EA%B3%A0%EB%A1%9D">둘째주 회고</a></li>
     </ul>
