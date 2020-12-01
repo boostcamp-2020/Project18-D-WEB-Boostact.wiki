@@ -3,7 +3,7 @@
 - [👨‍👨‍👧‍👦팀원 소개](https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/%ED%8C%80%EC%9B%90_%EC%86%8C%EA%B0%9C)
 
 ### 🎞 CONTENTS
-- [⚾팀 그라운드룰](https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/%E2%9A%BE-%ED%8C%80%EC%9B%90_%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C_%EB%A3%B0)
+- [⚾팀 그라운드룰](https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/%ED%8C%80_%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C_%EB%A3%B0_%EC%86%8C%EA%B0%9C)
 - [📌컨벤션](https://github.com/boostcamp-2020/Project18-D-WEB-CarrotMarket/wiki/%EC%BD%94%EB%94%A9_%EC%BB%A4%EB%B0%8B_%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 💻 FEATURE LIST
