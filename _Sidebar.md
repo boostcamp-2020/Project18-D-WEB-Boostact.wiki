@@ -21,11 +21,11 @@
   <div markdown="1">
     <ul>
 <li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">월요일 회의록</a></li>
-      <li> <a href="https://github.com/boostcamp-2020/Project18-D-WEB-CarrotMarket/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">화요일 회의록</a> </li>
-<li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">수요일 회의록</a> </li>
-<li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/%EB%AA%A9%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">목요일 회의록</a> </li>
-<li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%88%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">금요일 회의록</a> </li>
-<li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-VanillaMarket/wiki/%EC%B2%AB%EC%A7%B8%EC%A3%BC-%ED%9A%8C%EA%B3%A0">첫째주 회고</a></li>
+      <li> <a href="https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/1%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">화요일 회의록</a> </li>
+<li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/1%EC%A3%BC%EC%B0%A8-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">수요일 회의록</a> </li>
+<li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/1%EC%A3%BC%EC%B0%A8-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">목요일 회의록</a> </li>
+<li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/1%EC%A3%BC%EC%B0%A8-%EA%B8%88%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC">금요일 회의록</a> </li>
+<li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0">첫째주 회고</a></li>
     </ul>
   </div>
 </details>
