@@ -1,5 +1,5 @@
 ### 🍦 BOOSTACT
-- [개요](https://github.com/boostcamp-2020/Project18-D-WEB-CarrotMarket)
+- [개요](https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct)
 - [👨‍👨‍👧‍👦팀원 소개](https://github.com/boostcamp-2020/Project18-D-WEB-CarrotMarket/wiki/%ED%8C%80%EC%9B%90_%EC%86%8C%EA%B0%9C_%ED%8E%98%EC%9D%B4%EC%A7%80)
 
 ### 🎞 CONTENTS
