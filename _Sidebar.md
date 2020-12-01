@@ -4,7 +4,7 @@
 
 ### 🎞 CONTENTS
 - [⚾팀 그라운드룰](https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/%ED%8C%80_%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C_%EB%A3%B0_%EC%86%8C%EA%B0%9C)
-- [📌컨벤션](https://github.com/boostcamp-2020/Project18-D-WEB-CarrotMarket/wiki/%EC%BD%94%EB%94%A9_%EC%BB%A4%EB%B0%8B_%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [📌컨벤션](https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/%EC%BD%94%EB%94%A9_%EC%BB%A4%EB%B0%8B_%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 💻 FEATURE LIST
 - [백로그](https://docs.google.com/spreadsheets/d/14eKEucJSMrM6gBRpGd5yzwMRDGIA4IOu6ElaB2hqD4c/edit#gid=0)
