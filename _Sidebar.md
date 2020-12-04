@@ -81,6 +81,7 @@
 <li><a href = "https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/1%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C"
 >1주차 발표 자료</a></li>
 <li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-BoostAct/wiki/2%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C">2주차 발표 자료</a></li>
+<li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-Boostact/wiki/3%EC%A3%BC%EC%B0%A8-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C">3주차 발표 자료</a></li>
     </ul>
   </div>
 </details>
