@@ -69,6 +69,7 @@
   <div markdown="1">
     <ul>
 <li><a href="https://github.com/boostcamp-2020/Project18-D-WEB-Boostact/wiki/4%EC%A3%BC%EC%B0%A8-%EC%9B%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">월요일 회의록</a></li>
+<li><a href = "https://github.com/boostcamp-2020/Project18-D-WEB-Boostact/wiki/4%EC%A3%BC%EC%B0%A8-%ED%99%94%EC%9A%94%EC%9D%BC-%ED%9A%8C%EC%9D%98%EB%A1%9D">화요일 회의록</a></li>
     </ul>
   </div>
 </details>
