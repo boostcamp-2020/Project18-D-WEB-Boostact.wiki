@@ -81,6 +81,10 @@
   <summary>🔥 5주차 회의록</summary>
   <div markdown="1">
     <ul>
+<li><a href="">월요일 회의록</a></li>
+<li><a href = "">화요일 회의록</a></li>
+<li><a href = "">수요일 회의록</a></li>
+<li><a href = "">목요일 회의록</a></li>
     </ul>
   </div>
 </details>
